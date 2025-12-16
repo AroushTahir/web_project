@@ -1,0 +1,66 @@
+.reviews-container {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px dotted #444;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 800px;
+    font-family: 'MS PGothic', 'Hiragino Sans', 'Hiragino Kaku Gothic Pro', 'Meiryo', sans-serif;
+}
+
+.reviews-container h2 {
+    color: #aaa;
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    text-align: center;
+    border-bottom: 1px dotted #444;
+    padding-bottom: 15px;
+}
+
+.review-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dotted #444;
+    padding: 20px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.review-card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #4c5e87;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.reviewer-name {
+    color: #4c5e87;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.review-date {
+    color: #666;
+    font-size: 12px;
+}
+
+.review-rating {
+    color: #4c5e87;
+    font-size: 14px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+}
+
+.review-text {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+    text-align: justify;
+}

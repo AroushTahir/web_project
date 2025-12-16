@@ -1,0 +1,26 @@
+<div class="home-container">
+    <h1>{{pageTitle}}</h1>
+    
+    <div class="user-info">
+        <p class="info-label">NAME</p>
+        <p class="info-value">{{firstName}}</p>
+    </div>
+    
+    <div class="date-info">
+        <p class="info-label">CURRENT DATE</p>
+        <p class="info-value">{{currentDate}}</p>
+    </div>
+    
+    <div class="api-section">
+        <h2>POSTS</h2>
+        <div class="data-grid">
+            @for(post of data; track post.id) {
+                <div class="data-card">
+                    <h2 class="data-title">{{post.title}}</h2>
+                    <p class="data-body">{{post.body}}</p>
+                    <span class="data-id">ID: {{post.id}}</span>
+                </div>
+            }
+        </div>
+    </div>
+</div>
